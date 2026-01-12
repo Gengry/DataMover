@@ -1,18 +1,18 @@
-![DataMover Logo](https://datamover.cn/doc/logo1.png)
+# DataMover - 数据迁移与同步平台 | 可视化ETL工具 | 国产数据库迁移解决方案
 
-# DataMover
+![DataMover Logo](./image/logo1.png)
 
-**数据迁移 · 数据同步 · 轻量ETL · 可视化 · 国产兼容**
+**数据迁移 · 数据同步 · 轻量ETL · 可视化操作 · 国产化兼容**
 
-​    [**官网**](https://datamover.cn/) ·    [**在线文档**](https://datamover.cn/doc) ·    [**立即试用**](https://www.qianwen.com/chat/efa2ae1ea30b44bbaa1885d0cf787aeb?code=lapnbfugti&msclkid=8ac235409fe410a8381e5db264fb1fa5#-快速开始)  
+​    [**官网**](https://datamover.cn/) ·    [**在线文档**](https://datamover.cn/doc) ·    [**立即试用**](https://datamover.cn/download.html)
 
 ​    ![img](https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.0.0-blue?logo=git)    ![img](https://img.shields.io/badge/%E6%94%AF%E6%8C%8135%2B%E6%95%B0%E6%8D%AE%E6%BA%90-MySQL%2C%20PostgreSQL%2C%20Oracle%2C%20Kafka%2C%20Redis...-green)    ![img](https://img.shields.io/badge/%E9%83%A8%E7%BD%B2%E8%A6%81%E6%B1%82-JDK8+%20MySQL-orange)  
 
 ------
 
-## 🌟 为什么选择 DataMover？
+## 🎯 DataMover 产品定位 | 解决什么问题
 
-**DataMover** 是一款面向企业级场景的轻量级数据同步与迁移平台，专为解决异构数据库间的数据流转难题而设计。无需编码、无需复杂调度，5 分钟构建稳定可靠的数据管道。
+**DataMover** 是一款面向企业级场景的数据同步与迁移平台，专为解决异构数据库间的数据流转难题而设计。无需编码、无需复杂调度，5 分钟构建稳定可靠的数据管道。
 
 ### ✅ 核心优势
 
@@ -20,7 +20,7 @@
 - **全量 + 增量 + 实时同步**：基于时间戳、自增 ID 或日志解析（部分源），支持断点续传与失败重试  
 - **智能字段映射**：自动识别类型差异（如 MySQL `DATETIME` → PostgreSQL `TIMESTAMP`），支持手动调整  
 - **Web 可视化操作**：全流程图形界面，任务配置、监控、日志一目了然  
-- **私有化部署**：数据全程内网流转，满足金融、政务、能源等高安全要求  
+- **私有化部署**：数据全程内网流转，满足金融、政务、能源等高安全要求  ，数据不出内网，支持集群部署。
 - **永久免费版**：个人开发者、中小企业零成本使用（[详见免费版说明](https://www.qianwen.com/chat/efa2ae1ea30b44bbaa1885d0cf787aeb?code=lapnbfugti&msclkid=8ac235409fe410a8381e5db264fb1fa5#-免费版说明)）
 
 > 💡 **典型场景**：国产化替代迁移（MySQL → 达梦/PG）、业务库到分析库同步、多源数据汇聚、日志采集入仓等。
@@ -29,9 +29,7 @@
 
 ## 🔍 与 DataX、Kettle 等工具对比
 
-DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可视化”** 同步场景提供更优解。下表对比主流方案：
-
-DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可视化”** 同步场景提供更优解。下表对比业界常用方案：
+DataMover 并非要取代所有工具，而是为 **“易用、高频、可视化”** 同步场景提供更优解。下表对比业界常用方案：
 
 | 能力 | **DataMover** | **DataX** | **Kettle** | **Apache NiFi** | **Flink CDC** |
 |------|---------------|-----------|-------------|------------------|----------------|
@@ -45,18 +43,36 @@ DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可�
 | **学习成本** | 低（5 分钟上手） | 高（JSON 结构） | 中（ETL 概念） | 高（流处理模型） | 极高（需编程+流计算知识） |
 | **适合人群** | DBA、运维、业务开发 | 大数据工程师 | ETL 工程师 | 数据平台架构师 | 实时数仓工程师 |
 
-### 🎯 如何选择？
-- 如果你追求 **开箱即用、Web 管理、快速交付** → **选 DataMover**
-- 如果你在 **阿里系大数据生态**，且只需全量同步 → **用 DataX**
-- 如果你做 **复杂清洗转换**，且接受桌面客户端 → **用 Kettle**
-- 如果你要构建 **企业级数据湖入湖管道** → **考虑 NiFi**
-- 如果你需要 **已有Flink生态变更实时入仓** → **用 Flink CDC**
+### 适用场景建议
 
-> 💬 用户反馈：“NiFi 功能强大但太重，我们只是想每天同步订单表，DataMover 刚刚好。”
+#### ✅ **选择 DataMover**：
+
+- 企业日常数据同步需求
+- 国产化数据库迁移项目
+- 缺乏大数据专业团队的场景
+- 需要快速交付的数据项目
+- 对数据安全和私有化有要求
+
+#### ⚠️ **考虑其他工具**：
+
+- 已有成熟的大数据平台（可延续现有技术栈）
+- 需要进行复杂数据清洗和转换
+- 实时性要求极高的场景（毫秒级延迟）
+- 预算有限且有能力自行维护
+
+> 💬 用户反馈：“DataX 功能强大但太重，我们只是想每天同步订单表，DataMover 刚刚好，相比于DataX配置时间减少90%。”
 
 ---
 
 ## 🚀 快速开始
+
+### 系统要求
+
+- **操作系统**：CentOS /Ubuntu/Windows /macOS
+- **Java环境**：JDK 8或11（推荐OpenJDK）
+- **数据库**：MySQL 5.7+（用于存储元数据）
+- **硬件配置**：最低2核4GB，推荐4核8GB
+- **磁盘空间**：至少20GB可用空间
 
 ### 1. 下载安装包
 
@@ -71,6 +87,12 @@ DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可�
 - MySQL 5.7+（用于存储任务元数据，非同步目标）
 
 ### 3. 启动服务
+
+参考安装文档完成DataMover安装。
+
+[全新安装(Linux) | DataMover在线文档](https://datamover.cn/doc/guide/全新安装-Linux.html)
+
+[全新安装(Windows、Mac) | DataMover在线文档](https://datamover.cn/doc/guide/全新安装-Windows.html)
 
 ```bash
 # Linux / macOS
@@ -88,7 +110,9 @@ DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可�
 👉 **[http://ip:8000](http://ip:8080/)**
 默认账号：`admin`　密码：`admin123`
 
-> 📖 详细部署指南请见：[《快速开始》](https://datamover.cn/doc/guide/快速开始.html)
+![login](./image/login.png)
+
+> 📖 详细部署指南请见：[《快速开始》](https://datamover.cn/doc/guide/三分钟构建第一个任务.html)
 
 ------
 
@@ -100,9 +124,21 @@ DataMover 并非要取代所有工具，而是为 **“轻量级、高频、可�
 4. 选择同步模式：**全量** 或 **增量（基于时间字段）**  
 5. 启动任务，实时查看进度、速率、错误日志
 
+![1](./image/1.png)
+
+![1](./image/2.png)
+
+![1](./image/3.png)
+
+![1](./image/4.png)
+
+![1](./image/5.png)
+
+![1](./image/6.png)
 
 
-> 注：实际界面以产品版本为准。更多示例见 [用户案例](https://datamover.cn/case)。
+
+> 注：实际界面以产品版本为准。
 
 ------
 
